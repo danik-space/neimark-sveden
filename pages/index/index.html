@@ -284,14 +284,15 @@ body:has(.nm-sv-wrap),
 }
 .nm-sv-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-  gap: 14px;
-  margin-top: 16px;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 0;
 }
 .nm-sv-card {
   display: flex;
   align-items: center;
   gap: 14px;
+  width: 100%;
   padding: 18px 20px;
   min-height: 56px;
   background: #232f3a;
@@ -440,7 +441,6 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
   &lt;h1 class="nm-sv-h1"&gt;Сведения об образовательной организации&lt;/h1&gt;
   &lt;p class="nm-sv-sub"&gt;Автономная некоммерческая организация высшего образования «Университет НЕЙМАРК»&lt;/p&gt;
   &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Обязательные подразделы (Приказ Рособрнадзора № 1493)&lt;/h2&gt;
     &lt;div class="nm-sv-grid"&gt;
       &lt;a class="nm-sv-card" href="/sveden/common"&gt;&lt;span class="nm-sv-card-num"&gt;01&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Основные сведения&lt;/span&gt;&lt;/a&gt;
       &lt;a class="nm-sv-card" href="/sveden/struct"&gt;&lt;span class="nm-sv-card-num"&gt;02&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Структура и органы управления образовательной организацией&lt;/span&gt;&lt;/a&gt;
