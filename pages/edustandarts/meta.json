@@ -1,0 +1,20 @@
+{
+  "pageid": 483989509,
+  "projectid": 69121409,
+  "title": "Образовательные стандарты и требования",
+  "descr": "Образовательные стандарты и требования АНО ВО «Университет НЕЙМАРК».",
+  "alias": "sveden/edustandarts",
+  "url": "sveden/edustandarts",
+  "folderid": "11822409",
+  "sort": "180",
+  "date": "2026-12-18 12:00:00",
+  "published": "1797621135",
+  "changed": "1797620802",
+  "records": [
+    {
+      "recordid": "7023156501",
+      "tplid": "131"
+    }
+  ],
+  "test_url": "https://represent-decided-kingsnake.tilda.ws/sveden/edustandarts"
+}

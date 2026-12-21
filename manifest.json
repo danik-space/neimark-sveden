@@ -1,0 +1,285 @@
+{
+  "projectid": 69121409,
+  "project_title": "ИТ-кампус НЕЙМАРК (тест)",
+  "folderid": 11822409,
+  "test_domain": "https://represent-decided-kingsnake.tilda.ws",
+  "exported_at": "2026-12-21T19:01:16+03:00",
+  "pages": [
+    {
+      "slug": "index",
+      "pageid": 483943709,
+      "alias": "sveden",
+      "title": "Сведения об образовательной организации",
+      "record_ids": [
+        "7022618301",
+        "7022619201",
+        "7023224801"
+      ],
+      "html_file": "pages/index/index.html",
+      "meta_file": "pages/index/meta.json"
+    },
+    {
+      "slug": "common",
+      "pageid": 483943909,
+      "alias": "sveden/common",
+      "title": "Основные сведения",
+      "record_ids": [
+        "7022619401",
+        "7022620301",
+        "7023225001"
+      ],
+      "html_file": "pages/common/index.html",
+      "meta_file": "pages/common/meta.json"
+    },
+    {
+      "slug": "struct",
+      "pageid": 483944109,
+      "alias": "sveden/struct",
+      "title": "Структура и органы управления образовательной организацией",
+      "record_ids": [
+        "7022620701",
+        "7022621301",
+        "7023225201"
+      ],
+      "html_file": "pages/struct/index.html",
+      "meta_file": "pages/struct/meta.json"
+    },
+    {
+      "slug": "document",
+      "pageid": 483944209,
+      "alias": "sveden/document",
+      "title": "Документы",
+      "record_ids": [
+        "7022621601",
+        "7022622401",
+        "7023225501"
+      ],
+      "html_file": "pages/document/index.html",
+      "meta_file": "pages/document/meta.json"
+    },
+    {
+      "slug": "education",
+      "pageid": 483944409,
+      "alias": "sveden/education",
+      "title": "Образование",
+      "record_ids": [
+        "7022623801",
+        "7022625101",
+        "7023226901"
+      ],
+      "html_file": "pages/education/index.html",
+      "meta_file": "pages/education/meta.json"
+    },
+    {
+      "slug": "edustandarts",
+      "pageid": 483989509,
+      "alias": "sveden/edustandarts",
+      "title": "Образовательные стандарты и требования",
+      "record_ids": [
+        "7023156501"
+      ],
+      "html_file": "pages/edustandarts/index.html",
+      "meta_file": "pages/edustandarts/meta.json"
+    },
+    {
+      "slug": "managers",
+      "pageid": 483944509,
+      "alias": "sveden/managers",
+      "title": "Руководство",
+      "record_ids": [
+        "7022625401",
+        "7022626001",
+        "7023263601"
+      ],
+      "html_file": "pages/managers/index.html",
+      "meta_file": "pages/managers/meta.json"
+    },
+    {
+      "slug": "employees",
+      "pageid": 483944809,
+      "alias": "sveden/employees",
+      "title": "Педагогический состав",
+      "record_ids": [
+        "7022626901",
+        "7022627601",
+        "7023267601"
+      ],
+      "html_file": "pages/employees/index.html",
+      "meta_file": "pages/employees/meta.json"
+    },
+    {
+      "slug": "objects",
+      "pageid": 483944909,
+      "alias": "sveden/objects",
+      "title": "Материально-техническое обеспечение и оснащенность образовательного процесса. Доступная среда",
+      "record_ids": [
+        "7022627801",
+        "7022628401",
+        "7023272301"
+      ],
+      "html_file": "pages/objects/index.html",
+      "meta_file": "pages/objects/meta.json"
+    },
+    {
+      "slug": "grants",
+      "pageid": 483945409,
+      "alias": "sveden/grants",
+      "title": "Стипендии и меры поддержки обучающихся",
+      "record_ids": [
+        "7022632001",
+        "7022632601",
+        "7023275401"
+      ],
+      "html_file": "pages/grants/index.html",
+      "meta_file": "pages/grants/meta.json"
+    },
+    {
+      "slug": "paid_edu",
+      "pageid": 483945009,
+      "alias": "sveden/paid_edu",
+      "title": "Платные образовательные услуги",
+      "record_ids": [
+        "7022628601",
+        "7022629501",
+        "7023283301"
+      ],
+      "html_file": "pages/paid_edu/index.html",
+      "meta_file": "pages/paid_edu/meta.json"
+    },
+    {
+      "slug": "budget",
+      "pageid": 483945209,
+      "alias": "sveden/budget",
+      "title": "Финансово-хозяйственная деятельность",
+      "record_ids": [
+        "7022630001",
+        "7022631001",
+        "7023312101"
+      ],
+      "html_file": "pages/budget/index.html",
+      "meta_file": "pages/budget/meta.json"
+    },
+    {
+      "slug": "vacant",
+      "pageid": 483945309,
+      "alias": "sveden/vacant",
+      "title": "Вакантные места для приема (перевода) обучающихся",
+      "record_ids": [
+        "7022631301",
+        "7022631901",
+        "7023316601"
+      ],
+      "html_file": "pages/vacant/index.html",
+      "meta_file": "pages/vacant/meta.json"
+    },
+    {
+      "slug": "inter",
+      "pageid": 483945509,
+      "alias": "sveden/inter",
+      "title": "Международное сотрудничество",
+      "record_ids": [
+        "7022633001",
+        "7022633601",
+        "7023330101"
+      ],
+      "html_file": "pages/inter/index.html",
+      "meta_file": "pages/inter/meta.json"
+    },
+    {
+      "slug": "catering",
+      "pageid": 483945609,
+      "alias": "sveden/catering",
+      "title": "Организация питания в образовательной организации",
+      "record_ids": [
+        "7022633801",
+        "7022634401",
+        "7023335301"
+      ],
+      "html_file": "pages/catering/index.html",
+      "meta_file": "pages/catering/meta.json"
+    },
+    {
+      "slug": "predpisaniya",
+      "pageid": 483944309,
+      "alias": "sveden/predpisaniya",
+      "title": "Предписания органов, осуществляющих государственный контроль (надзор) в сфере образования",
+      "record_ids": [
+        "7022622801",
+        "7022623401",
+        "7023343101"
+      ],
+      "html_file": "pages/predpisaniya/index.html",
+      "meta_file": "pages/predpisaniya/meta.json"
+    },
+    {
+      "slug": "licensing",
+      "pageid": 483945809,
+      "alias": "sveden/licensing",
+      "title": "Образовательные программы к лицензированию",
+      "record_ids": [
+        "7022635901",
+        "7022636601",
+        "7023355601"
+      ],
+      "html_file": "pages/licensing/index.html",
+      "meta_file": "pages/licensing/meta.json"
+    },
+    {
+      "slug": "experts",
+      "pageid": 483945909,
+      "alias": "sveden/experts",
+      "title": "Руководители и эксперты",
+      "record_ids": [
+        "7022636701",
+        "7022636801",
+        "7022636901",
+        "7022637001",
+        "7022637101",
+        "7022637201",
+        "7022637301",
+        "7022637401",
+        "7022637501",
+        "7022637601",
+        "7022637701",
+        "7022637801",
+        "7022637901",
+        "7022638001",
+        "7022638101",
+        "7022638201",
+        "7022638301",
+        "7022638401",
+        "7022638501",
+        "7022638601",
+        "7022638701",
+        "7022638801",
+        "7022638901",
+        "7022639001",
+        "7022639101",
+        "7022639201",
+        "7022639301",
+        "7022639401",
+        "7022639501",
+        "7022639601",
+        "7022639701",
+        "7022639801",
+        "7022639901",
+        "7022640001",
+        "7022640101",
+        "7022640201",
+        "7022640301",
+        "7022640401",
+        "7022640501",
+        "7022640601",
+        "7022640701",
+        "7022640801",
+        "7022640901",
+        "7022641001",
+        "7022641101",
+        "7022641201"
+      ],
+      "html_file": "pages/experts/index.html",
+      "meta_file": "pages/experts/meta.json",
+      "blocks_file": "pages/experts/blocks.json"
+    }
+  ]
+}
