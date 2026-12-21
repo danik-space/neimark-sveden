@@ -113,17 +113,19 @@ body:has(.nm-sv-wrap),
 .nm-sv-kv {
   display: grid;
   grid-template-columns: minmax(240px, 360px) 1fr;
-  gap: 0 28px;
-  align-items: baseline;
+  gap: 0;
+  align-items: stretch;
 }
 .nm-sv-k {
-  font-size: 15px;
+  font-size: 16px;
+  line-height: 1.4;
   color: #b9cbdf;
-  padding: 13px 0;
+  padding: 13px 28px 13px 0;
   border-bottom: 1px solid rgba(185, 203, 223, 0.14);
 }
 .nm-sv-v {
   font-size: 16px;
+  line-height: 1.4;
   color: #ffffff;
   padding: 13px 0;
   border-bottom: 1px solid rgba(185, 203, 223, 0.14);
@@ -409,8 +411,8 @@ body.blind-mode .nm-sv-sec {
   .nm-sv-sec h3 { font-size: 16px; margin: 20px 0 10px; }
   .nm-sv-sec p { font-size: 15px; }
   .nm-sv-kv { grid-template-columns: 1fr; gap: 0; }
-  .nm-sv-k { font-size: 13.5px; padding: 12px 0 3px; border-bottom: none; color: #b9cbdf; }
-  .nm-sv-v { font-size: 15px; padding: 0 0 12px; border-bottom: 1px solid rgba(185, 203, 223, 0.16); }
+  .nm-sv-k { font-size: 15px; line-height: 1.4; padding: 12px 0 4px; border-bottom: none; color: #b9cbdf; }
+  .nm-sv-v { font-size: 15px; line-height: 1.4; padding: 0 0 12px; border-bottom: 1px solid rgba(185, 203, 223, 0.16); }
   .nm-sv-grid { grid-template-columns: 1fr; gap: 10px; }
   .nm-sv-card { padding: 14px 16px; min-height: 52px; }
   .nm-sv-card-title { font-size: 14.5px; }
