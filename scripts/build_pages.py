@@ -414,6 +414,28 @@ def write_text(path: Path, text: str) -> None:
     path.write_text(text, encoding="utf-8")
 
 
+def write_edustandarts_redirect() -> None:
+    """Canonical Order/MR slug is eduStandarts; the exported page lives at edustandarts."""
+    target = Path("sveden") / "eduStandarts" / "index.html"
+    canonical = "../edustandarts/"
+    document = f"""<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="refresh" content="0; url={canonical}">
+  <link rel="canonical" href="{canonical}">
+  <title>Образовательные стандарты и требования</title>
+</head>
+<body>
+  <p><a href="{canonical}">Образовательные стандарты и требования</a></p>
+</body>
+</html>
+"""
+    write_text(DIST / target, document)
+    print("built eduStandarts redirect")
+
+
 def build() -> None:
     manifest = load_json(MANIFEST_PATH)
     pages = manifest.get("pages") or []
@@ -432,6 +454,7 @@ def build() -> None:
     slug_targets = {
         page["slug"]: page_output_path(page["slug"]) for page in pages
     }
+    slug_targets["eduStandarts"] = page_output_path("edustandarts")
 
     built = 0
     for page in pages:
@@ -464,6 +487,7 @@ def build() -> None:
         built += 1
         print(f"built {slug}")
 
+    write_edustandarts_redirect()
     print(f"OK: built {built} pages into {DIST}")
 
 
