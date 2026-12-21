@@ -14,3 +14,6 @@ Thumbs.db
 .cache/
 tmp/
 temp/
+
+# GitHub Pages build output
+dist/

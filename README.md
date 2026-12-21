@@ -41,6 +41,7 @@ pages/<slug>/index.html    отформатированный HTML страни�
 pages/<slug>/meta.json     метаданные страницы (pageid, title, alias, descr, folderid, блоки)
 pages/experts/blocks.json  структура и JSON Zero-блоков страницы experts
 manifest.json              сводная карта всех страниц
+scripts/build_pages.py     сборка статического сайта в dist/ для GitHub Pages
 ```
 
 ## Как вести версионирование
@@ -50,3 +51,11 @@ manifest.json              сводная карта всех страниц
 3. Один коммит — одна логическая правка; в сообщении указывайте страницу и основание (пункт Приказа № 1493 / МР).
 4. Перед переносом на прод ставьте тег, например `v2026-12-21`.
 5. Секреты, токены и `.env` в репозиторий не добавлять.
+
+## Публикация на GitHub Pages
+
+Исходники Tilda в `pages/<slug>/index.html` и `css/custom.css` не изменяются. Скрипт `python3 scripts/build_pages.py` собирает готовый сайт в `dist/`.
+
+1. Откройте **Settings → Pages → Source: GitHub Actions**.
+2. После пуша в `main` workflow `.github/workflows/pages.yml` опубликует сайт: https://danik-space.github.io/neimark-sveden/
+3. Локально: `python3 scripts/build_pages.py` и откройте `dist/index.html` или поднимите любой статический сервер из каталога `dist/`.
