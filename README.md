@@ -17,7 +17,7 @@
 | Структура и органы управления образовательной организацией | `/sveden/struct` | 483944109 | [index.html](pages/struct/index.html) · [meta.json](pages/struct/meta.json) | https://represent-decided-kingsnake.tilda.ws/sveden/struct |
 | Документы | `/sveden/document` | 483944209 | [index.html](pages/document/index.html) · [meta.json](pages/document/meta.json) | https://represent-decided-kingsnake.tilda.ws/sveden/document |
 | Образование | `/sveden/education` | 483944409 | [index.html](pages/education/index.html) · [meta.json](pages/education/meta.json) | https://represent-decided-kingsnake.tilda.ws/sveden/education |
-| Образовательные стандарты и требования | `/sveden/edustandarts` | 483989509 | [index.html](pages/edustandarts/index.html) · [meta.json](pages/edustandarts/meta.json) | https://represent-decided-kingsnake.tilda.ws/sveden/edustandarts |
+| Образовательные стандарты и требования | `/sveden/eduStandarts` | 483989509 | [index.html](pages/edustandarts/index.html) · [meta.json](pages/edustandarts/meta.json) | https://represent-decided-kingsnake.tilda.ws/sveden/edustandarts |
 | Руководство | `/sveden/managers` | 483944509 | [index.html](pages/managers/index.html) · [meta.json](pages/managers/meta.json) | https://represent-decided-kingsnake.tilda.ws/sveden/managers |
 | Педагогический состав | `/sveden/employees` | 483944809 | [index.html](pages/employees/index.html) · [meta.json](pages/employees/meta.json) | https://represent-decided-kingsnake.tilda.ws/sveden/employees |
 | Материально-техническое обеспечение и оснащенность образовательного процесса. Доступная среда | `/sveden/objects` | 483944909 | [index.html](pages/objects/index.html) · [meta.json](pages/objects/meta.json) | https://represent-decided-kingsnake.tilda.ws/sveden/objects |

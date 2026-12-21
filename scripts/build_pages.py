@@ -260,12 +260,23 @@ def load_json(path: Path) -> dict:
         return json.load(fh)
 
 
+# Tilda exported this page as /sveden/edustandarts. The published address
+# keeps the capital letter used by the section links: /sveden/eduStandarts.
+PUBLIC_OUTPUT_SLUGS = {
+    "edustandarts": "eduStandarts",
+}
+
+
+def output_slug(slug: str) -> str:
+    return PUBLIC_OUTPUT_SLUGS.get(slug, slug)
+
+
 def page_output_path(slug: str, root_copy: bool = False) -> Path:
     if root_copy:
         return Path("index.html")
     if slug == "index":
         return Path("sveden") / "index.html"
-    return Path("sveden") / slug / "index.html"
+    return Path("sveden") / output_slug(slug) / "index.html"
 
 
 def relative_href(from_file: Path, to_file: Path) -> str:
@@ -415,9 +426,9 @@ def write_text(path: Path, text: str) -> None:
 
 
 def write_edustandarts_redirect() -> None:
-    """Canonical Order/MR slug is eduStandarts; the exported page lives at edustandarts."""
-    target = Path("sveden") / "eduStandarts" / "index.html"
-    canonical = "../edustandarts/"
+    """Keep the Tilda export path working after the published slug gained a capital S."""
+    target = Path("sveden") / "edustandarts" / "index.html"
+    canonical = "../eduStandarts/"
     document = f"""<!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -433,7 +444,7 @@ def write_edustandarts_redirect() -> None:
 </html>
 """
     write_text(DIST / target, document)
-    print("built eduStandarts redirect")
+    print("built edustandarts redirect")
 
 
 def build() -> None:
@@ -455,6 +466,7 @@ def build() -> None:
         page["slug"]: page_output_path(page["slug"]) for page in pages
     }
     slug_targets["eduStandarts"] = page_output_path("edustandarts")
+    slug_targets["edustandarts"] = page_output_path("edustandarts")
 
     built = 0
     for page in pages:
