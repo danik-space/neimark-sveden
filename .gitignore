@@ -11,6 +11,8 @@ Thumbs.db
 *.temp
 *.swp
 *.swo
+*.pyc
+__pycache__/
 .cache/
 tmp/
 temp/
