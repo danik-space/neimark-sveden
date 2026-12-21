@@ -1,0 +1,64 @@
+@font-face {
+  font-family: 'Paratype-BiformPixel';
+  src: url('https://static.tildacdn.com/tild3537-3431-4939-b739-343035373630/Paratype-Biform-Pixe.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Paratype-Biform-Regularwoff';
+  src: url('https://static.tildacdn.com/tild6565-3461-4235-b132-306334623361/Paratype-Biform-Regu.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+body:has(.nm-sv-wrap),
+#allrecords:has(.nm-sv-wrap),
+.t-rec:has(.nm-sv-wrap) {
+  background-color: #151c22 !important;
+  color: #ffffff;
+}
+/* Fix 1: Clean table typography — never break short words/years inside scrollable tables */
+.nm-sv-wrap .nm-sv-table {
+  width: max-content !important;
+  min-width: 100% !important;
+  table-layout: auto !important;
+}
+.nm-sv-wrap .nm-sv-table th,
+.nm-sv-wrap .nm-sv-table td {
+  overflow-wrap: break-word !important;
+  word-break: normal !important;
+  hyphens: none !important;
+  min-width: 115px;
+  max-width: 340px;
+}
+.nm-sv-wrap .nm-sv-table th:first-child,
+.nm-sv-wrap .nm-sv-table td:first-child {
+  min-width: 72px;
+}
+/* Fix 2 & 3: Mobile badges stay compact inline pills + H1 clears fixed accessibility button */
+@media (max-width: 768px) {
+  .nm-sv-wrap .nm-sv-bc,
+  .nm-sv-wrap .nm-sv-h1 {
+    padding-right: 48px !important;
+  }
+  .nm-sv-wrap .nm-sv-doc-item {
+    align-items: flex-start !important;
+  }
+  .nm-sv-wrap .nm-sv-doc-link {
+    width: 100% !important;
+  }
+  .nm-sv-wrap .nm-sv-badge {
+    width: auto !important;
+    align-self: flex-start !important;
+  }
+  .nm-sv-wrap .nm-sv-table th,
+  .nm-sv-wrap .nm-sv-table td {
+    min-width: 105px;
+    max-width: 260px;
+  }
+  .nm-sv-wrap .nm-sv-table th:first-child,
+  .nm-sv-wrap .nm-sv-table td:first-child {
+    min-width: 66px;
+  }
+}

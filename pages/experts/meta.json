@@ -1,0 +1,201 @@
+{
+  "pageid": 483945909,
+  "projectid": 69121409,
+  "title": "Руководители и эксперты",
+  "descr": "Руководители и эксперты Университета НЕЙМАРК.",
+  "alias": "sveden/experts",
+  "url": "sveden/experts",
+  "folderid": "11822409",
+  "sort": "30",
+  "date": "2026-12-18 20:50:28",
+  "published": "1797620112",
+  "changed": "1797617424",
+  "records": [
+    {
+      "recordid": "7022636701",
+      "tplid": "758"
+    },
+    {
+      "recordid": "7022636801",
+      "tplid": "396"
+    },
+    {
+      "recordid": "7022636901",
+      "tplid": "396"
+    },
+    {
+      "recordid": "7022637001",
+      "tplid": "527"
+    },
+    {
+      "recordid": "7022637101",
+      "tplid": "527"
+    },
+    {
+      "recordid": "7022637201",
+      "tplid": "527"
+    },
+    {
+      "recordid": "7022637301",
+      "tplid": "396"
+    },
+    {
+      "recordid": "7022637401",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022637501",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022637601",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022637701",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022637801",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022637901",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022638001",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022638101",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022638201",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022638301",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022638401",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022638501",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022638601",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022638701",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022638801",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022638901",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022639001",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022639101",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022639201",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022639301",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022639401",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022639501",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022639601",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022639701",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022639801",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022639901",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022640001",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022640101",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022640201",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022640301",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022640401",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022640501",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022640601",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022640701",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022640801",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022640901",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022641001",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022641101",
+      "tplid": "702"
+    },
+    {
+      "recordid": "7022641201",
+      "tplid": "750_0"
+    }
+  ],
+  "test_url": "https://represent-decided-kingsnake.tilda.ws/sveden/experts",
+  "note": "Страница на Zero-блоках и стандартных блоках (не T123). index.html - отрендеренный HTML всех блоков (get_record_html); blocks.json - список блоков и JSON Zero-блоков."
+}
