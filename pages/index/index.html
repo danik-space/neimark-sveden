@@ -78,21 +78,16 @@ body:has(.nm-sv-wrap),
   color: #fd9968;
 }
 .nm-sv-sec {
-  background: #1d262e;
-  border: 1px solid rgba(185, 203, 223, 0.22);
-  border-radius: 8px;
-  padding: 28px 30px;
-  margin-bottom: 24px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin-bottom: 0;
   position: relative;
   max-width: 100%;
 }
 .nm-sv-sec::before {
-  content: '';
-  display: block;
-  width: 64px;
-  height: 2px;
-  background: #fd9968;
-  margin-bottom: 16px;
+  display: none;
 }
 .nm-sv-sec h2 {
   font-family: 'Paratype-Biform-Regularwoff', Arial, sans-serif;
@@ -398,13 +393,18 @@ body.blind-mode .nm-sv-nav {
   border-color: #ffffff !important;
 }
 body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
+body.blind-mode .nm-sv-sec {
+  background: transparent !important;
+  border: none !important;
+}
 @media (max-width: 768px) {
   .nm-sv-wrap { padding: 26px 14px 48px; }
   .nm-sv-bc { font-size: 13px; margin-bottom: 18px; gap: 4px 6px; }
   .nm-sv-h1 { font-size: 26px; line-height: 1.22; margin-bottom: 10px; }
   .nm-sv-sub { font-size: 14.5px; margin-bottom: 24px; }
-  .nm-sv-sec, .nm-sv-nav { padding: 20px 16px; margin-bottom: 18px; }
-  .nm-sv-sec::before { width: 48px; margin-bottom: 12px; }
+  .nm-sv-sec { padding: 0; margin-bottom: 0; }
+  .nm-sv-nav { padding: 20px 16px; margin-bottom: 18px; }
+  .nm-sv-sec::before { display: none; }
   .nm-sv-sec h2 { font-size: 19px; margin-bottom: 14px; }
   .nm-sv-sec h3 { font-size: 16px; margin: 20px 0 10px; }
   .nm-sv-sec p { font-size: 15px; }
@@ -430,7 +430,8 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
 @media (max-width: 480px) {
   .nm-sv-wrap { padding: 20px 12px 40px; }
   .nm-sv-h1 { font-size: 23px; }
-  .nm-sv-sec, .nm-sv-nav { padding: 16px 14px; border-radius: 6px; }
+  .nm-sv-sec { padding: 0; border-radius: 0; }
+  .nm-sv-nav { padding: 16px 14px; border-radius: 6px; }
   .nm-sv-sec h2 { font-size: 18px; }
   .nm-sv-table { font-size: 13px; min-width: 520px; }
   .nm-sv-table th, .nm-sv-table td { padding: 9px 10px; }
