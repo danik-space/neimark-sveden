@@ -119,16 +119,18 @@ body:has(.nm-sv-wrap),
   display: grid;
   grid-template-columns: minmax(240px, 360px) 1fr;
   gap: 0 28px;
-  align-items: baseline;
+  align-items: stretch;
 }
 .nm-sv-k {
-  font-size: 15px;
+  font-size: 16px;
+  line-height: 1.4;
   color: #b9cbdf;
   padding: 13px 0;
   border-bottom: 1px solid rgba(185, 203, 223, 0.14);
 }
 .nm-sv-v {
   font-size: 16px;
+  line-height: 1.4;
   color: #ffffff;
   padding: 13px 0;
   border-bottom: 1px solid rgba(185, 203, 223, 0.14);
@@ -408,8 +410,8 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
   .nm-sv-sec h3 { font-size: 16px; margin: 20px 0 10px; }
   .nm-sv-sec p { font-size: 15px; }
   .nm-sv-kv { grid-template-columns: 1fr; gap: 0; }
-  .nm-sv-k { font-size: 13.5px; padding: 12px 0 3px; border-bottom: none; color: #b9cbdf; }
-  .nm-sv-v { font-size: 15px; padding: 0 0 12px; border-bottom: 1px solid rgba(185, 203, 223, 0.16); }
+  .nm-sv-k { font-size: 15px; line-height: 1.4; padding: 12px 0 4px; border-bottom: none; color: #b9cbdf; }
+  .nm-sv-v { font-size: 15px; line-height: 1.4; padding: 0 0 12px; border-bottom: 1px solid rgba(185, 203, 223, 0.16); }
   .nm-sv-grid { grid-template-columns: 1fr; gap: 10px; }
   .nm-sv-card { padding: 14px 16px; min-height: 52px; }
   .nm-sv-card-title { font-size: 14.5px; }
@@ -438,9 +440,9 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
 &lt;div class="nm-sv-wrap"&gt;
   &lt;nav class="nm-sv-bc" aria-label="Хлебные крошки"&gt;&lt;a href="/"&gt;НЕЙМАРК. Главная&lt;/a&gt;&lt;span&gt;→&lt;/span&gt;&lt;a href="/sveden"&gt;Сведения об образовательной организации&lt;/a&gt;&lt;span&gt;→&lt;/span&gt;&lt;span&gt;Руководство&lt;/span&gt;&lt;/nav&gt;
   &lt;h1 class="nm-sv-h1"&gt;Руководство&lt;/h1&gt;
-  &lt;p class="nm-sv-sub"&gt;Информация размещена в соответствии с Приказом Рособрнадзора от 04.08.2023 № 1493 (в ред. от 30.04.2026) и Методическими рекомендациями v10.0.0.&lt;/p&gt;
+  &lt;p class="nm-sv-sub"&gt;Автономная некоммерческая организация высшего образования «Университет НЕЙМАРК»&lt;/p&gt;
   &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Руководитель образовательной организации&lt;/h2&gt;
+    &lt;h2&gt;Информация о руководителе образовательной организации&lt;/h2&gt;
     &lt;div class="nm-sv-table-wrap"&gt;
       &lt;table class="nm-sv-table"&gt;
         &lt;thead&gt;
@@ -449,14 +451,14 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
         &lt;tbody&gt;
           &lt;tr itemprop="rucovodstvo"&gt;
             &lt;td itemprop="fio"&gt;Нежметдинов Рамиль Амирович&lt;/td&gt;
-            &lt;td itemprop="post"&gt;Директор АНО ВО «Университет НЕЙМАРК»&lt;/td&gt;
-            &lt;td itemprop="telephone"&gt;&lt;a href="tel:+78312283322"&gt;+7 (831) 228-33-22&lt;/a&gt;&lt;/td&gt;
+            &lt;td itemprop="post"&gt;Директор&lt;/td&gt;
+            &lt;td itemprop="telephone"&gt;&lt;a href="tel:+78312289988"&gt;+7 831 228 99 88&lt;/a&gt;&lt;/td&gt;
             &lt;td itemprop="email"&gt;&lt;a href="mailto:info@neimark-it.ru"&gt;info@neimark-it.ru&lt;/a&gt;&lt;/td&gt;
           &lt;/tr&gt;
           &lt;tr itemprop="rucovodstvo"&gt;
-            &lt;td itemprop="fio"&gt;Колесников Дмитрий Сергеевич &lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ УТОЧНИТЬ по приказам: Колесников Д.С. или Хабибуллин А.Р.]&lt;/span&gt;&lt;/td&gt;
+            &lt;td itemprop="fio"&gt;Колесников Дмитрий Сергеевич&lt;/td&gt;
             &lt;td itemprop="post"&gt;Исполняющий обязанности ректора&lt;/td&gt;
-            &lt;td itemprop="telephone"&gt;&lt;a href="tel:+78312283322"&gt;+7 (831) 228-33-22&lt;/a&gt;&lt;/td&gt;
+            &lt;td itemprop="telephone"&gt;&lt;a href="tel:+78312289988"&gt;+7 831 228 99 88&lt;/a&gt;&lt;/td&gt;
             &lt;td itemprop="email"&gt;&lt;a href="mailto:info@neimark-it.ru"&gt;info@neimark-it.ru&lt;/a&gt;&lt;/td&gt;
           &lt;/tr&gt;
         &lt;/tbody&gt;
@@ -464,7 +466,7 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
     &lt;/div&gt;
   &lt;/section&gt;
   &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Заместители руководителя образовательной организации&lt;/h2&gt;
+    &lt;h2&gt;Информация о заместителях руководителя образовательной организации&lt;/h2&gt;
     &lt;div class="nm-sv-table-wrap"&gt;
       &lt;table class="nm-sv-table"&gt;
         &lt;thead&gt;
@@ -482,7 +484,7 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
     &lt;/div&gt;
   &lt;/section&gt;
   &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Руководители филиалов и представительств&lt;/h2&gt;
+    &lt;h2&gt;Информация о руководителях филиалов, представительств образовательной организации&lt;/h2&gt;
     &lt;div class="nm-sv-table-wrap"&gt;
       &lt;table class="nm-sv-table"&gt;
         &lt;thead&gt;
@@ -510,7 +512,7 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
     &lt;li&gt;&lt;a href="/sveden/struct" class=""&gt;02. Структура и органы управления образовательной организацией&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/document" class=""&gt;03. Документы&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/education" class=""&gt;04. Образование&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/edustandarts" class=""&gt;05. Образовательные стандарты и требования&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/sveden/eduStandarts" class=""&gt;05. Образовательные стандарты и требования&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/managers" class="active"&gt;06. Руководство&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/employees" class=""&gt;07. Педагогический состав&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/objects" class=""&gt;08. Материально-техническое обеспечение и оснащенность образовательного процесса. Доступная среда&lt;/a&gt;&lt;/li&gt;

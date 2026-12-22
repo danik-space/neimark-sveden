@@ -62,3 +62,87 @@ body:has(.nm-sv-wrap),
     min-width: 66px;
   }
 }
+/* Collapsible groups for «Иные ЛНА» on /sveden/document */
+.nm-sv-wrap .nm-sv-acc {
+  background: #232f3a;
+  border: 1px solid rgba(185, 203, 223, 0.24);
+  border-radius: 8px;
+  margin: 0 0 12px;
+  overflow: hidden;
+}
+.nm-sv-wrap .nm-sv-acc:last-child {
+  margin-bottom: 0;
+}
+.nm-sv-wrap .nm-sv-acc > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  padding: 14px 18px;
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.4;
+  background: #232f3a;
+  border-bottom: 1px solid transparent;
+}
+.nm-sv-wrap .nm-sv-acc > summary::-webkit-details-marker {
+  display: none;
+}
+.nm-sv-wrap .nm-sv-acc > summary::after {
+  content: '+';
+  flex: 0 0 auto;
+  color: #fd9968;
+  font-size: 22px;
+  line-height: 1;
+}
+.nm-sv-wrap .nm-sv-acc[open] > summary {
+  border-bottom-color: rgba(253, 153, 104, 0.45);
+  color: #fd9968;
+}
+.nm-sv-wrap .nm-sv-acc[open] > summary::after {
+  content: '–';
+}
+.nm-sv-wrap .nm-sv-acc > summary:hover,
+.nm-sv-wrap .nm-sv-acc > summary:focus-visible {
+  background: #293744;
+  color: #fd9968;
+  outline: none;
+}
+.nm-sv-wrap .nm-sv-acc .nm-sv-doc-list {
+  padding: 14px 14px 16px;
+}
+body.blind-mode .nm-sv-wrap .nm-sv-acc,
+body.blind-mode .nm-sv-wrap .nm-sv-acc > summary {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+body.blind-mode .nm-sv-wrap .nm-sv-acc > summary::after {
+  color: #ffffff !important;
+}
+body.blind-mode .nm-sv-wrap .nm-sv-acc[open] > summary {
+  color: #ffffff !important;
+  border-bottom-color: #ffffff !important;
+}
+body.blind-mode .nm-sv-wrap .nm-sv-doc-item:hover,
+body.blind-mode .nm-sv-wrap .nm-sv-doc-item:hover .nm-sv-doc-link,
+body.blind-mode .nm-sv-wrap .nm-sv-doc-item:hover .nm-sv-doc-link::after,
+body.blind-mode .nm-sv-wrap .nm-sv-doc-item:hover .nm-sv-badge-pdf {
+  background: #000000 !important;
+  color: #00ffff !important;
+  border-color: #ffffff !important;
+}
+@media (max-width: 768px) {
+  .nm-sv-wrap .nm-sv-acc > summary {
+    min-height: 44px;
+    padding: 12px 14px;
+    font-size: 15px;
+    align-items: flex-start;
+  }
+  .nm-sv-wrap .nm-sv-acc .nm-sv-doc-list {
+    padding: 12px 10px 14px;
+  }
+}

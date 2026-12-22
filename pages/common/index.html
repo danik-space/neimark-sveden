@@ -119,16 +119,18 @@ body:has(.nm-sv-wrap),
   display: grid;
   grid-template-columns: minmax(240px, 360px) 1fr;
   gap: 0 28px;
-  align-items: baseline;
+  align-items: stretch;
 }
 .nm-sv-k {
-  font-size: 15px;
+  font-size: 16px;
+  line-height: 1.4;
   color: #b9cbdf;
   padding: 13px 0;
   border-bottom: 1px solid rgba(185, 203, 223, 0.14);
 }
 .nm-sv-v {
   font-size: 16px;
+  line-height: 1.4;
   color: #ffffff;
   padding: 13px 0;
   border-bottom: 1px solid rgba(185, 203, 223, 0.14);
@@ -408,8 +410,8 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
   .nm-sv-sec h3 { font-size: 16px; margin: 20px 0 10px; }
   .nm-sv-sec p { font-size: 15px; }
   .nm-sv-kv { grid-template-columns: 1fr; gap: 0; }
-  .nm-sv-k { font-size: 13.5px; padding: 12px 0 3px; border-bottom: none; color: #b9cbdf; }
-  .nm-sv-v { font-size: 15px; padding: 0 0 12px; border-bottom: 1px solid rgba(185, 203, 223, 0.16); }
+  .nm-sv-k { font-size: 15px; line-height: 1.4; padding: 12px 0 4px; border-bottom: none; color: #b9cbdf; }
+  .nm-sv-v { font-size: 15px; line-height: 1.4; padding: 0 0 12px; border-bottom: 1px solid rgba(185, 203, 223, 0.16); }
   .nm-sv-grid { grid-template-columns: 1fr; gap: 10px; }
   .nm-sv-card { padding: 14px 16px; min-height: 52px; }
   .nm-sv-card-title { font-size: 14.5px; }
@@ -438,7 +440,7 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
 &lt;div class="nm-sv-wrap"&gt;
   &lt;nav class="nm-sv-bc" aria-label="Хлебные крошки"&gt;&lt;a href="/"&gt;НЕЙМАРК. Главная&lt;/a&gt;&lt;span&gt;→&lt;/span&gt;&lt;a href="/sveden"&gt;Сведения об образовательной организации&lt;/a&gt;&lt;span&gt;→&lt;/span&gt;&lt;span&gt;Основные сведения&lt;/span&gt;&lt;/nav&gt;
   &lt;h1 class="nm-sv-h1"&gt;Основные сведения&lt;/h1&gt;
-  &lt;p class="nm-sv-sub"&gt;Информация размещена в соответствии с Приказом Рособрнадзора от 04.08.2023 № 1493 (в ред. от 30.04.2026) и Методическими рекомендациями v10.0.0.&lt;/p&gt;
+  &lt;p class="nm-sv-sub"&gt;Автономная некоммерческая организация высшего образования «Университет НЕЙМАРК»&lt;/p&gt;
   &lt;section class="nm-sv-sec"&gt;
     &lt;h2&gt;Общие сведения об образовательной организации&lt;/h2&gt;
     &lt;div class="nm-sv-kv"&gt;
@@ -456,17 +458,15 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
         &lt;strong&gt;Фактический адрес:&lt;/strong&gt; 603104, Нижегородская область, г. Нижний Новгород, ул. Ульянова, д. 13
       &lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Режим и график работы образовательной организации&lt;/div&gt;
-      &lt;div class="nm-sv-v" itemprop="workTime"&gt;Понедельник – четверг: 09:00–18:00; пятница: 09:00–17:00; суббота, воскресенье — выходные дни.&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="workTime"&gt;Понедельник – четверг: 09:00–18:00&lt;br&gt;Пятница: 09:00–17:00&lt;br&gt;Суббота, воскресенье: выходные дни.&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Контактные телефоны образовательной организации&lt;/div&gt;
       &lt;div class="nm-sv-v" itemprop="telephone"&gt;&lt;a href="tel:+78312289988"&gt;+7 (831) 228-99-88&lt;/a&gt;&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Адрес электронной почты образовательной организации&lt;/div&gt;
       &lt;div class="nm-sv-v" itemprop="email"&gt;&lt;a href="mailto:info@neimark-it.ru"&gt;info@neimark-it.ru&lt;/a&gt;&lt;/div&gt;
-      &lt;div class="nm-sv-k"&gt;Представительства и филиалы&lt;/div&gt;
-      &lt;div class="nm-sv-v"&gt;Отсутствуют&lt;/div&gt;
     &lt;/div&gt;
   &lt;/section&gt;
   &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Сведения об учредителе образовательной организации&lt;/h2&gt;
+    &lt;h2&gt;Информация об учредителе (учредителях) образовательной организации&lt;/h2&gt;
     &lt;div class="nm-sv-table-wrap"&gt;
       &lt;table class="nm-sv-table"&gt;
         &lt;thead&gt;
@@ -481,10 +481,10 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
         &lt;tbody&gt;
           &lt;tr itemprop="uchredLaw"&gt;
             &lt;td itemprop="nameUchred"&gt;Автономная некоммерческая организация «Проектный офис стратегии развития Нижегородской области»&lt;/td&gt;
-            &lt;td itemprop="addressUchred"&gt;&lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ ЗАПОЛНИТЬ: юридический адрес учредителя]&lt;/span&gt;&lt;/td&gt;
-            &lt;td itemprop="telUchred"&gt;&lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ ЗАПОЛНИТЬ: контактный телефон учредителя]&lt;/span&gt;&lt;/td&gt;
-            &lt;td itemprop="mailUchred"&gt;&lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ ЗАПОЛНИТЬ: e-mail учредителя]&lt;/span&gt;&lt;/td&gt;
-            &lt;td itemprop="websiteUchred"&gt;&lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ ЗАПОЛНИТЬ: официальный сайт учредителя]&lt;/span&gt;&lt;/td&gt;
+            &lt;td itemprop="addressUchred"&gt;603093, г. Нижний Новгород, ул. Деловая, д. 9, пом. 16&lt;/td&gt;
+            &lt;td itemprop="telUchred"&gt;&lt;a href="tel:+78314378886"&gt;+7(831) 437 88 86&lt;/a&gt;&lt;/td&gt;
+            &lt;td itemprop="mailUchred"&gt;&lt;a href="mailto:strategy@nobl.ru"&gt;strategy@nobl.ru&lt;/a&gt;&lt;/td&gt;
+            &lt;td itemprop="websiteUchred"&gt;&lt;a href="https://strategy.nobl.ru/" target="_blank" rel="noopener"&gt;https://strategy.nobl.ru/&lt;/a&gt;&lt;/td&gt;
           &lt;/tr&gt;
         &lt;/tbody&gt;
       &lt;/table&gt;
@@ -500,57 +500,23 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
       &lt;div class="nm-sv-k"&gt;Места проведения практики&lt;/div&gt;
       &lt;div class="nm-sv-v" itemprop="addressPlacePrac"&gt;Отсутствуют &lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ УТОЧНИТЬ при наличии программ с практикой]&lt;/span&gt;&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Места проведения практической подготовки обучающихся&lt;/div&gt;
-      &lt;div class="nm-sv-v" itemprop="addressPlacePod"&gt;Отсутствуют &lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ УТОЧНИТЬ при наличии практической подготовки]&lt;/span&gt;&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="addressPlacePodg"&gt;Отсутствуют &lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ УТОЧНИТЬ при наличии практической подготовки]&lt;/span&gt;&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Места проведения государственной итоговой аттестации&lt;/div&gt;
       &lt;div class="nm-sv-v" itemprop="addressPlaceGia"&gt;Отсутствуют (реализуются дополнительные профессиональные программы без ГИА)&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Места осуществления образовательной деятельности по дополнительным профессиональным программам&lt;/div&gt;
       &lt;div class="nm-sv-v" itemprop="addressPlaceDop"&gt;603104, Нижегородская область, г. Нижний Новгород, ул. Нартова, д. 6, помещение пом. П1а&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Места осуществления образовательной деятельности по основным программам профессионального обучения&lt;/div&gt;
-      &lt;div class="nm-sv-v" itemprop="addressPlaceOpp"&gt;Отсутствуют&lt;/div&gt;
-    &lt;/div&gt;
-    &lt;h3&gt;Реестр сетевых договоров&lt;/h3&gt;
-    &lt;div class="nm-sv-table-wrap"&gt;
-      &lt;table class="nm-sv-table"&gt;
-        &lt;thead&gt;
-          &lt;tr&gt;
-            &lt;th&gt;Партнер сетевого договора&lt;/th&gt;
-            &lt;th&gt;Образовательная программа&lt;/th&gt;
-            &lt;th&gt;Уровень подготовки&lt;/th&gt;
-            &lt;th&gt;Период реализации&lt;/th&gt;
-            &lt;th&gt;Место осуществления образовательной деятельности&lt;/th&gt;
-            &lt;th&gt;Дополнительная информация&lt;/th&gt;
-          &lt;/tr&gt;
-        &lt;/thead&gt;
-        &lt;tbody&gt;
-          &lt;tr&gt;
-            &lt;td&gt;ПАО Сбербанк&lt;/td&gt;
-            &lt;td&gt;Разработка и управление продуктом. Все, что нужно знать PO junior+&lt;/td&gt;
-            &lt;td&gt;Дополнительная профессиональная программа повышения квалификации&lt;/td&gt;
-            &lt;td&gt;01.04.2025 – 17.06.2025&lt;/td&gt;
-            &lt;td&gt;603104, Нижегородская область, г. Нижний Новгород, ул. Нартова, д. 6, помещение пом. П1А&lt;/td&gt;
-            &lt;td&gt;Очно-заочная форма обучения с применением ДОТ&lt;/td&gt;
-          &lt;/tr&gt;
-          &lt;tr&gt;
-            &lt;td&gt;АНО ДПО «ОЦЦС»&lt;/td&gt;
-            &lt;td&gt;Обеспечение безопасности персональных данных при их обработке в информационных системах персональных данных&lt;/td&gt;
-            &lt;td&gt;Дополнительная профессиональная программа повышения квалификации&lt;/td&gt;
-            &lt;td&gt;01.06.2025 – 30.06.2025; 01.09.2025 – 30.09.2025; 01.11.2025 – 30.11.2025&lt;/td&gt;
-            &lt;td&gt;603104, Нижегородская область, г. Нижний Новгород, ул. Нартова, д. 6, помещение пом. П1А&lt;/td&gt;
-            &lt;td&gt;Очно-заочная форма обучения с применением ДОТ&lt;/td&gt;
-          &lt;/tr&gt;
-        &lt;/tbody&gt;
-      &lt;/table&gt;
+      &lt;div class="nm-sv-v" itemprop="addressPlaceOppo"&gt;Отсутствуют&lt;/div&gt;
     &lt;/div&gt;
   &lt;/section&gt;
   &lt;section class="nm-sv-sec"&gt;
     &lt;h2&gt;Лицензия на осуществление образовательной деятельности&lt;/h2&gt;
     &lt;ul class="nm-sv-doc-list"&gt;
       &lt;li class="nm-sv-doc-item"&gt;
-        &lt;a class="nm-sv-doc-link" itemprop="licenseDocLink" href="https://file.neimark-it.ru/Сведения%20об%20образовательной%20орагнизации/Основные%20сведения/3.%20Выписка%20из%20реестра%20лицензий.pdf" target="_blank" rel="noopener"&gt;Выписка из реестра лицензий на осуществление образовательной деятельности&lt;/a&gt;
+        &lt;a class="nm-sv-doc-link" itemprop="licenseDocLink" href="https://file.neimark-it.ru/%D0%A1%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BE%D0%B1%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B8%CC%86%20%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5%20%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F/3.%20%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%20%D0%B8%D0%B7%20%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80%D0%B0%20%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D0%B8%CC%86.pdf" target="_blank" rel="noopener"&gt;Выписка из реестра лицензий на осуществление образовательной деятельности&lt;/a&gt;
         &lt;span class="nm-sv-badge nm-sv-badge-pdf"&gt;PDF&lt;/span&gt;
       &lt;/li&gt;
     &lt;/ul&gt;
-    &lt;div class="nm-sv-note"&gt;Примечание: в соответствии с Приказом Рособрнадзора от 03.07.2025 № 1353 сведения о государственной аккредитации исключены из подраздела «Основные сведения» (с 01.03.2026) и отражаются в подразделе «Образование». По состоянию на текущую дату государственная аккредитация по реализуемым программам отсутствует.&lt;/div&gt;
   &lt;/section&gt;
   &lt;nav class="nm-sv-nav" aria-label="Навигация по разделу Сведения об образовательной организации"&gt;
   &lt;div class="nm-sv-nav-head"&gt;
@@ -562,7 +528,7 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
     &lt;li&gt;&lt;a href="/sveden/struct" class=""&gt;02. Структура и органы управления образовательной организацией&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/document" class=""&gt;03. Документы&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/education" class=""&gt;04. Образование&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/edustandarts" class=""&gt;05. Образовательные стандарты и требования&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/sveden/eduStandarts" class=""&gt;05. Образовательные стандарты и требования&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/managers" class=""&gt;06. Руководство&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/employees" class=""&gt;07. Педагогический состав&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/objects" class=""&gt;08. Материально-техническое обеспечение и оснащенность образовательного процесса. Доступная среда&lt;/a&gt;&lt;/li&gt;

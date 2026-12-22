@@ -119,16 +119,18 @@ body:has(.nm-sv-wrap),
   display: grid;
   grid-template-columns: minmax(240px, 360px) 1fr;
   gap: 0 28px;
-  align-items: baseline;
+  align-items: stretch;
 }
 .nm-sv-k {
-  font-size: 15px;
+  font-size: 16px;
+  line-height: 1.4;
   color: #b9cbdf;
   padding: 13px 0;
   border-bottom: 1px solid rgba(185, 203, 223, 0.14);
 }
 .nm-sv-v {
   font-size: 16px;
+  line-height: 1.4;
   color: #ffffff;
   padding: 13px 0;
   border-bottom: 1px solid rgba(185, 203, 223, 0.14);
@@ -408,8 +410,8 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
   .nm-sv-sec h3 { font-size: 16px; margin: 20px 0 10px; }
   .nm-sv-sec p { font-size: 15px; }
   .nm-sv-kv { grid-template-columns: 1fr; gap: 0; }
-  .nm-sv-k { font-size: 13.5px; padding: 12px 0 3px; border-bottom: none; color: #b9cbdf; }
-  .nm-sv-v { font-size: 15px; padding: 0 0 12px; border-bottom: 1px solid rgba(185, 203, 223, 0.16); }
+  .nm-sv-k { font-size: 15px; line-height: 1.4; padding: 12px 0 4px; border-bottom: none; color: #b9cbdf; }
+  .nm-sv-v { font-size: 15px; line-height: 1.4; padding: 0 0 12px; border-bottom: 1px solid rgba(185, 203, 223, 0.16); }
   .nm-sv-grid { grid-template-columns: 1fr; gap: 10px; }
   .nm-sv-card { padding: 14px 16px; min-height: 52px; }
   .nm-sv-card-title { font-size: 14.5px; }
@@ -438,14 +440,13 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
 &lt;div class="nm-sv-wrap"&gt;
   &lt;nav class="nm-sv-bc" aria-label="Хлебные крошки"&gt;&lt;a href="/"&gt;НЕЙМАРК. Главная&lt;/a&gt;&lt;span&gt;→&lt;/span&gt;&lt;a href="/sveden"&gt;Сведения об образовательной организации&lt;/a&gt;&lt;span&gt;→&lt;/span&gt;&lt;span&gt;Материально-техническое обеспечение и оснащенность образовательного процесса. Доступная среда&lt;/span&gt;&lt;/nav&gt;
   &lt;h1 class="nm-sv-h1"&gt;Материально-техническое обеспечение и оснащенность образовательного процесса. Доступная среда&lt;/h1&gt;
-  &lt;p class="nm-sv-sub"&gt;Информация размещена в соответствии с Приказом Рособрнадзора от 04.08.2023 № 1493 (в ред. от 30.04.2026) и Методическими рекомендациями v10.0.0.&lt;/p&gt;
+  &lt;p class="nm-sv-sub"&gt;Автономная некоммерческая организация высшего образования «Университет НЕЙМАРК»&lt;/p&gt;
   &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Сведения об оборудованных учебных кабинетах и объектах для практических занятий&lt;/h2&gt;
-    &lt;p&gt;Помещения, предусмотренные для осуществления образовательного процесса, соответствуют санитарно-эпидемиологическим правилам, нормативам и правилам пожарной безопасности.&lt;/p&gt;
+    &lt;h2&gt;Сведения об оборудованных учебных кабинетах&lt;/h2&gt;
     &lt;div class="nm-sv-table-wrap"&gt;
       &lt;table class="nm-sv-table"&gt;
         &lt;thead&gt;
-          &lt;tr&gt;&lt;th&gt;Адрес места нахождения&lt;/th&gt;&lt;th&gt;Наименование оборудованного учебного кабинета&lt;/th&gt;&lt;th&gt;Оснащённость оборудованного учебного кабинета&lt;/th&gt;&lt;th&gt;Приспособленность для использования инвалидами и лицами с ОВЗ&lt;/th&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;th&gt;Адрес&lt;/th&gt;&lt;th&gt;Наименование оборудованных учебных кабинетов/объектов для проведения практических занятий&lt;/th&gt;&lt;th&gt;Оснащенность оборудованных учебных кабинетов/объектов для проведения практических занятий&lt;/th&gt;&lt;th&gt;Приспособленность для использования инвалидами и лицами с ограниченными возможностями здоровья&lt;/th&gt;&lt;/tr&gt;
         &lt;/thead&gt;
         &lt;tbody&gt;
           &lt;tr itemprop="purposeCab"&gt;
@@ -457,11 +458,13 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
         &lt;/tbody&gt;
       &lt;/table&gt;
     &lt;/div&gt;
-    &lt;h3&gt;Объекты для проведения практических занятий&lt;/h3&gt;
+  &lt;/section&gt;
+  &lt;section class="nm-sv-sec"&gt;
+    &lt;h2&gt;Сведения об объектах проведения практических занятий&lt;/h2&gt;
     &lt;div class="nm-sv-table-wrap"&gt;
       &lt;table class="nm-sv-table"&gt;
         &lt;thead&gt;
-          &lt;tr&gt;&lt;th&gt;Адрес&lt;/th&gt;&lt;th&gt;Наименование объекта&lt;/th&gt;&lt;th&gt;Оснащённость&lt;/th&gt;&lt;th&gt;Приспособленность для ОВЗ&lt;/th&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;th&gt;Адрес&lt;/th&gt;&lt;th&gt;Наименование оборудованных учебных кабинетов/объектов для проведения практических занятий&lt;/th&gt;&lt;th&gt;Оснащенность оборудованных учебных кабинетов/объектов для проведения практических занятий&lt;/th&gt;&lt;th&gt;Приспособленность для использования инвалидами и лицами с ограниченными возможностями здоровья&lt;/th&gt;&lt;/tr&gt;
         &lt;/thead&gt;
         &lt;tbody&gt;
           &lt;tr itemprop="purposePrac"&gt;
@@ -475,21 +478,31 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
     &lt;/div&gt;
   &lt;/section&gt;
   &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Библиотеки и объекты спорта&lt;/h2&gt;
+    &lt;h2&gt;Сведения о наличии оборудованных библиотек&lt;/h2&gt;
     &lt;div class="nm-sv-table-wrap"&gt;
       &lt;table class="nm-sv-table"&gt;
         &lt;thead&gt;
-          &lt;tr&gt;&lt;th&gt;Тип объекта&lt;/th&gt;&lt;th&gt;Наименование&lt;/th&gt;&lt;th&gt;Адрес места нахождения&lt;/th&gt;&lt;th&gt;Приспособленность для инвалидов и лиц с ОВЗ&lt;/th&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;th&gt;Наименование объекта&lt;/th&gt;&lt;th&gt;Адрес места нахождения&lt;/th&gt;&lt;th&gt;Приспособленность для использования инвалидами и лицами с ограниченными возможностями здоровья&lt;/th&gt;&lt;/tr&gt;
         &lt;/thead&gt;
         &lt;tbody&gt;
           &lt;tr itemprop="purposeLibr"&gt;
-            &lt;td&gt;Библиотека / ЭБС&lt;/td&gt;
-            &lt;td itemprop="objName"&gt;&lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ ЗАПОЛНИТЬ: сведения о библиотеке / электронной библиотечной системе (ЭБС)]&lt;/span&gt;&lt;/td&gt;
+            &lt;td itemprop="objName"&gt;ЭБС "Лань"&lt;/td&gt;
             &lt;td itemprop="objAddress"&gt;603104, г. Нижний Новгород, ул. Нартова, д. 6, пом. П1а&lt;/td&gt;
             &lt;td itemprop="objOvz"&gt;Предусмотрен удалённый доступ через ЭИОС и версию для слабовидящих&lt;/td&gt;
           &lt;/tr&gt;
+        &lt;/tbody&gt;
+      &lt;/table&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+  &lt;section class="nm-sv-sec"&gt;
+    &lt;h2&gt;Сведения о наличии оборудованных объектов спорта&lt;/h2&gt;
+    &lt;div class="nm-sv-table-wrap"&gt;
+      &lt;table class="nm-sv-table"&gt;
+        &lt;thead&gt;
+          &lt;tr&gt;&lt;th&gt;Наименование объекта&lt;/th&gt;&lt;th&gt;Адрес места нахождения&lt;/th&gt;&lt;th&gt;Приспособленность для использования инвалидами и лицами с ограниченными возможностями здоровья&lt;/th&gt;&lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
           &lt;tr itemprop="purposeSport"&gt;
-            &lt;td&gt;Объекты спорта&lt;/td&gt;
             &lt;td itemprop="objName"&gt;Отсутствуют &lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ УТОЧНИТЬ при наличии договора на спортзал]&lt;/span&gt;&lt;/td&gt;
             &lt;td itemprop="objAddress"&gt;—&lt;/td&gt;
             &lt;td itemprop="objOvz"&gt;—&lt;/td&gt;
@@ -499,7 +512,7 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
     &lt;/div&gt;
   &lt;/section&gt;
   &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Средства обучения, доступ к информационным системам и доступная среда&lt;/h2&gt;
+    &lt;h2&gt;Сведения о средствах обучения и воспитания, доступе к информационным системам и информационно-телекоммуникационным сетям, электронных образовательных ресурсах и специальных условиях для инвалидов и лиц с ограниченными возможностями здоровья&lt;/h2&gt;
     &lt;div class="nm-sv-kv"&gt;
       &lt;div class="nm-sv-k"&gt;Средства обучения и воспитания&lt;/div&gt;
       &lt;div class="nm-sv-v" itemprop="purposeFacil"&gt;Компьютерное оборудование (101 ПК), программное обеспечение, электронная информационно-образовательная среда (ЭИОС). &lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ ЗАПОЛНИТЬ: перечень средств обучения и ПО]&lt;/span&gt;&lt;/div&gt;
@@ -510,9 +523,9 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
       &lt;div class="nm-sv-k"&gt;Доступ к информационным системам, приспособленный для инвалидов и лиц с ОВЗ&lt;/div&gt;
       &lt;div class="nm-sv-v" itemprop="comNetOvz"&gt;Обеспечен доступ к ЭИОС и официальному сайту с версией для слабовидящих (увеличение шрифта, контрастные схемы).&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Электронные образовательные ресурсы (ЭОР)&lt;/div&gt;
-      &lt;div class="nm-sv-v" itemprop="erList"&gt;&lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ ЗАПОЛНИТЬ: перечень собственных и сторонних ЭОР (LMS Moodle, ЭБС и др.) со ссылками]&lt;/span&gt;&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="erList"&gt;&lt;a href="https://e.lanbook.com/" target="_blank" rel="noopener"&gt;ЭБС "Лань"&lt;/a&gt;&lt;br&gt;&lt;a href="https://lms.neimark-it.ru" target="_blank" rel="noopener"&gt;LMS Университета НЕЙМАРК&lt;/a&gt;&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Электронные образовательные ресурсы, приспособленные для инвалидов и лиц с ОВЗ&lt;/div&gt;
-      &lt;div class="nm-sv-v" itemprop="erListOvz"&gt;&lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ ЗАПОЛНИТЬ: ссылки на ЭОР, адаптированные для ОВЗ]&lt;/span&gt;&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="erListOvz"&gt;&lt;a href="https://e.lanbook.com/" target="_blank" rel="noopener"&gt;ЭБС "Лань"&lt;/a&gt; — приспособлен для использования инвалидами и лицами с ОВЗ&lt;br&gt;&lt;a href="https://lms.neimark-it.ru" target="_blank" rel="noopener"&gt;LMS Университета НЕЙМАРК&lt;/a&gt; — приспособлен для использования инвалидами и лицами с ОВЗ&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Обеспечение беспрепятственного доступа в здания образовательной организации&lt;/div&gt;
       &lt;div class="nm-sv-v" itemprop="ovz"&gt;Входные двери в здания имеют беспрепятственный проход с проезжей части и тротуара. Пешеходные дорожки на территории не имеют препятствий при перемещении инвалидных кресел-каталок. &lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ УТОЧНИТЬ: привести в соответствие фактический адрес ул. Ульянова, д. 13 и лицензионный адрес ул. Нартова, д. 6]&lt;/span&gt;&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Специальные технические средства обучения коллективного и индивидуального пользования&lt;/div&gt;
@@ -520,16 +533,26 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
     &lt;/div&gt;
   &lt;/section&gt;
   &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Сведения о наличии общежития и интерната&lt;/h2&gt;
+    &lt;h2&gt;Сведения о наличии общежития, интерната, количестве жилых помещений, формировании платы за проживание и порядке предоставления жилых помещений в общежитиях&lt;/h2&gt;
     &lt;div class="nm-sv-kv"&gt;
       &lt;div class="nm-sv-k"&gt;Наличие общежития&lt;/div&gt;
-      &lt;div class="nm-sv-v" itemprop="hostelInfo"&gt;Отсутствует (количество общежитий: &lt;span itemprop="hostelNum"&gt;0&lt;/span&gt;, жилых помещений: &lt;span itemprop="hostelNumRooms"&gt;0&lt;/span&gt;, приспособленных для ОВЗ: &lt;span itemprop="hostelNumOvz"&gt;0&lt;/span&gt;)&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="hostelInfo"&gt;Отсутствует&lt;/div&gt;
+      &lt;div class="nm-sv-k"&gt;Количество общежитий&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="hostelNum"&gt;0&lt;/div&gt;
+      &lt;div class="nm-sv-k"&gt;Количество жилых помещений в общежитиях&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="hostelNumRooms"&gt;0&lt;/div&gt;
+      &lt;div class="nm-sv-k"&gt;Количество общежитий, приспособленных для использования инвалидами и лицами с ОВЗ&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="hostelNumOvz"&gt;0&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Наличие интерната&lt;/div&gt;
-      &lt;div class="nm-sv-v" itemprop="interInfo"&gt;Отсутствует (количество интернатов: &lt;span itemprop="interNum"&gt;0&lt;/span&gt;, приспособленных для ОВЗ: &lt;span itemprop="interNumOvz"&gt;0&lt;/span&gt;)&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="interInfo"&gt;Отсутствует&lt;/div&gt;
+      &lt;div class="nm-sv-k"&gt;Количество интернатов&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="interNum"&gt;0&lt;/div&gt;
+      &lt;div class="nm-sv-k"&gt;Количество интернатов, приспособленных для использования инвалидами и лицами с ОВЗ&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="interNumOvz"&gt;0&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Условия для беспрепятственного доступа в общежитие / интернат&lt;/div&gt;
-      &lt;div class="nm-sv-v" itemprop="hostelInterOvz"&gt;Не применимо (общежитие и интернат отсутствуют)&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="hostelInterOvz"&gt;Отсутствует&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Локальные акты о формировании платы за проживание и предоставлении мест&lt;/div&gt;
-      &lt;div class="nm-sv-v"&gt;&lt;span itemprop="localActObSt"&gt;Не применимо&lt;/span&gt; / &lt;span itemprop="localActObPred"&gt;Не применимо&lt;/span&gt;&lt;/div&gt;
+      &lt;div class="nm-sv-v"&gt;&lt;span itemprop="localActObSt"&gt;Отсутствует&lt;/span&gt; / &lt;span itemprop="localActObPred"&gt;Отсутствует&lt;/span&gt;&lt;/div&gt;
     &lt;/div&gt;
   &lt;/section&gt;
   &lt;nav class="nm-sv-nav" aria-label="Навигация по разделу Сведения об образовательной организации"&gt;
@@ -542,7 +565,7 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
     &lt;li&gt;&lt;a href="/sveden/struct" class=""&gt;02. Структура и органы управления образовательной организацией&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/document" class=""&gt;03. Документы&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/education" class=""&gt;04. Образование&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/edustandarts" class=""&gt;05. Образовательные стандарты и требования&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/sveden/eduStandarts" class=""&gt;05. Образовательные стандарты и требования&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/managers" class=""&gt;06. Руководство&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/employees" class=""&gt;07. Педагогический состав&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/sveden/objects" class="active"&gt;08. Материально-техническое обеспечение и оснащенность образовательного процесса. Доступная среда&lt;/a&gt;&lt;/li&gt;

@@ -78,21 +78,16 @@ body:has(.nm-sv-wrap),
   color: #fd9968;
 }
 .nm-sv-sec {
-  background: #1d262e;
-  border: 1px solid rgba(185, 203, 223, 0.22);
-  border-radius: 8px;
-  padding: 28px 30px;
-  margin-bottom: 24px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin-bottom: 0;
   position: relative;
   max-width: 100%;
 }
 .nm-sv-sec::before {
-  content: '';
-  display: block;
-  width: 64px;
-  height: 2px;
-  background: #fd9968;
-  margin-bottom: 16px;
+  display: none;
 }
 .nm-sv-sec h2 {
   font-family: 'Paratype-Biform-Regularwoff', Arial, sans-serif;
@@ -119,16 +114,18 @@ body:has(.nm-sv-wrap),
   display: grid;
   grid-template-columns: minmax(240px, 360px) 1fr;
   gap: 0 28px;
-  align-items: baseline;
+  align-items: stretch;
 }
 .nm-sv-k {
-  font-size: 15px;
+  font-size: 16px;
+  line-height: 1.4;
   color: #b9cbdf;
   padding: 13px 0;
   border-bottom: 1px solid rgba(185, 203, 223, 0.14);
 }
 .nm-sv-v {
   font-size: 16px;
+  line-height: 1.4;
   color: #ffffff;
   padding: 13px 0;
   border-bottom: 1px solid rgba(185, 203, 223, 0.14);
@@ -284,14 +281,15 @@ body:has(.nm-sv-wrap),
 }
 .nm-sv-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-  gap: 14px;
-  margin-top: 16px;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 0;
 }
 .nm-sv-card {
   display: flex;
   align-items: center;
   gap: 14px;
+  width: 100%;
   padding: 18px 20px;
   min-height: 56px;
   background: #232f3a;
@@ -397,19 +395,24 @@ body.blind-mode .nm-sv-nav {
   border-color: #ffffff !important;
 }
 body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
+body.blind-mode .nm-sv-sec {
+  background: transparent !important;
+  border: none !important;
+}
 @media (max-width: 768px) {
   .nm-sv-wrap { padding: 26px 14px 48px; }
   .nm-sv-bc { font-size: 13px; margin-bottom: 18px; gap: 4px 6px; }
   .nm-sv-h1 { font-size: 26px; line-height: 1.22; margin-bottom: 10px; }
   .nm-sv-sub { font-size: 14.5px; margin-bottom: 24px; }
-  .nm-sv-sec, .nm-sv-nav { padding: 20px 16px; margin-bottom: 18px; }
-  .nm-sv-sec::before { width: 48px; margin-bottom: 12px; }
+  .nm-sv-sec { padding: 0; margin-bottom: 0; }
+  .nm-sv-nav { padding: 20px 16px; margin-bottom: 18px; }
+  .nm-sv-sec::before { display: none; }
   .nm-sv-sec h2 { font-size: 19px; margin-bottom: 14px; }
   .nm-sv-sec h3 { font-size: 16px; margin: 20px 0 10px; }
   .nm-sv-sec p { font-size: 15px; }
   .nm-sv-kv { grid-template-columns: 1fr; gap: 0; }
-  .nm-sv-k { font-size: 13.5px; padding: 12px 0 3px; border-bottom: none; color: #b9cbdf; }
-  .nm-sv-v { font-size: 15px; padding: 0 0 12px; border-bottom: 1px solid rgba(185, 203, 223, 0.16); }
+  .nm-sv-k { font-size: 15px; line-height: 1.4; padding: 12px 0 4px; border-bottom: none; color: #b9cbdf; }
+  .nm-sv-v { font-size: 15px; line-height: 1.4; padding: 0 0 12px; border-bottom: 1px solid rgba(185, 203, 223, 0.16); }
   .nm-sv-grid { grid-template-columns: 1fr; gap: 10px; }
   .nm-sv-card { padding: 14px 16px; min-height: 52px; }
   .nm-sv-card-title { font-size: 14.5px; }
@@ -429,7 +432,8 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
 @media (max-width: 480px) {
   .nm-sv-wrap { padding: 20px 12px 40px; }
   .nm-sv-h1 { font-size: 23px; }
-  .nm-sv-sec, .nm-sv-nav { padding: 16px 14px; border-radius: 6px; }
+  .nm-sv-sec { padding: 0; border-radius: 0; }
+  .nm-sv-nav { padding: 16px 14px; border-radius: 6px; }
   .nm-sv-sec h2 { font-size: 18px; }
   .nm-sv-table { font-size: 13px; min-width: 520px; }
   .nm-sv-table th, .nm-sv-table td { padding: 9px 10px; }
@@ -438,32 +442,14 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
 &lt;div class="nm-sv-wrap"&gt;
   &lt;nav class="nm-sv-bc" aria-label="Хлебные крошки"&gt;&lt;a href="/"&gt;НЕЙМАРК. Главная&lt;/a&gt;&lt;span&gt;→&lt;/span&gt;&lt;span&gt;Сведения об образовательной организации&lt;/span&gt;&lt;/nav&gt;
   &lt;h1 class="nm-sv-h1"&gt;Сведения об образовательной организации&lt;/h1&gt;
-  &lt;p class="nm-sv-sub"&gt;Автономная некоммерческая организация высшего образования «Университет НЕЙМАРК». Структура раздела соответствует Приказу Рособрнадзора от 04.08.2023 № 1493 (ред. от 30.04.2026).&lt;/p&gt;
+  &lt;p class="nm-sv-sub"&gt;Автономная некоммерческая организация высшего образования «Университет НЕЙМАРК»&lt;/p&gt;
   &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Быстрый доступ к основным документам&lt;/h2&gt;
-    &lt;ul class="nm-sv-doc-list"&gt;
-      &lt;li class="nm-sv-doc-item"&gt;
-        &lt;a class="nm-sv-doc-link" href="https://file.neimark-it.ru/Сведения%20об%20образовательной%20орагнизации/1.%20Устав%20организации.pdf" target="_blank" rel="noopener"&gt;Устав организации (АНО ВО «Университет НЕЙМАРК»)&lt;/a&gt;
-        &lt;span class="nm-sv-badge nm-sv-badge-pdf"&gt;PDF&lt;/span&gt;
-      &lt;/li&gt;
-      &lt;li class="nm-sv-doc-item"&gt;
-        &lt;a class="nm-sv-doc-link" href="https://file.neimark-it.ru/Сведения%20об%20образовательной%20орагнизации/2.%20Реквизиты.pdf" target="_blank" rel="noopener"&gt;Реквизиты организации&lt;/a&gt;
-        &lt;span class="nm-sv-badge nm-sv-badge-pdf"&gt;PDF&lt;/span&gt;
-      &lt;/li&gt;
-      &lt;li class="nm-sv-doc-item"&gt;
-        &lt;a class="nm-sv-doc-link" href="https://file.neimark-it.ru/Сведения%20об%20образовательной%20орагнизации/Основные%20сведения/3.%20Выписка%20из%20реестра%20лицензий.pdf" target="_blank" rel="noopener"&gt;Выписка из реестра лицензий на осуществление образовательной деятельности&lt;/a&gt;
-        &lt;span class="nm-sv-badge nm-sv-badge-pdf"&gt;PDF&lt;/span&gt;
-      &lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/section&gt;
-  &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Обязательные подразделы (Приказ Рособрнадзора № 1493)&lt;/h2&gt;
     &lt;div class="nm-sv-grid"&gt;
       &lt;a class="nm-sv-card" href="/sveden/common"&gt;&lt;span class="nm-sv-card-num"&gt;01&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Основные сведения&lt;/span&gt;&lt;/a&gt;
       &lt;a class="nm-sv-card" href="/sveden/struct"&gt;&lt;span class="nm-sv-card-num"&gt;02&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Структура и органы управления образовательной организацией&lt;/span&gt;&lt;/a&gt;
       &lt;a class="nm-sv-card" href="/sveden/document"&gt;&lt;span class="nm-sv-card-num"&gt;03&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Документы&lt;/span&gt;&lt;/a&gt;
       &lt;a class="nm-sv-card" href="/sveden/education"&gt;&lt;span class="nm-sv-card-num"&gt;04&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Образование&lt;/span&gt;&lt;/a&gt;
-      &lt;a class="nm-sv-card" href="/sveden/edustandarts"&gt;&lt;span class="nm-sv-card-num"&gt;05&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Образовательные стандарты и требования&lt;/span&gt;&lt;/a&gt;
+      &lt;a class="nm-sv-card" href="/sveden/eduStandarts"&gt;&lt;span class="nm-sv-card-num"&gt;05&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Образовательные стандарты и требования&lt;/span&gt;&lt;/a&gt;
       &lt;a class="nm-sv-card" href="/sveden/managers"&gt;&lt;span class="nm-sv-card-num"&gt;06&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Руководство&lt;/span&gt;&lt;/a&gt;
       &lt;a class="nm-sv-card" href="/sveden/employees"&gt;&lt;span class="nm-sv-card-num"&gt;07&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Педагогический состав&lt;/span&gt;&lt;/a&gt;
       &lt;a class="nm-sv-card" href="/sveden/objects"&gt;&lt;span class="nm-sv-card-num"&gt;08&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Материально-техническое обеспечение и оснащенность образовательного процесса. Доступная среда&lt;/span&gt;&lt;/a&gt;
@@ -475,36 +461,6 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
       &lt;a class="nm-sv-card" href="/sveden/catering"&gt;&lt;span class="nm-sv-card-num"&gt;14&lt;/span&gt;&lt;span class="nm-sv-card-title"&gt;Организация питания в образовательной организации&lt;/span&gt;&lt;/a&gt;
     &lt;/div&gt;
   &lt;/section&gt;
-  &lt;section class="nm-sv-sec"&gt;
-    &lt;h2&gt;Дополнительные страницы раздела&lt;/h2&gt;
-    &lt;ul class="nm-sv-doc-list"&gt;
-      &lt;li class="nm-sv-doc-item"&gt;&lt;a class="nm-sv-doc-link" href="/sveden/predpisaniya"&gt;Предписания органов, осуществляющих государственный контроль (надзор) в сфере образования&lt;/a&gt;&lt;/li&gt;
-      &lt;li class="nm-sv-doc-item"&gt;&lt;a class="nm-sv-doc-link" href="/sveden/licensing"&gt;Образовательные программы к лицензированию&lt;/a&gt;&lt;/li&gt;
-      &lt;li class="nm-sv-doc-item"&gt;&lt;a class="nm-sv-doc-link" href="/sveden/experts"&gt;Руководители и эксперты Университета НЕЙМАРК&lt;/a&gt;&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/section&gt;
-  &lt;nav class="nm-sv-nav" aria-label="Навигация по разделу Сведения об образовательной организации"&gt;
-  &lt;div class="nm-sv-nav-head"&gt;
-    &lt;h2&gt;Раздел «Сведения об образовательной организации»&lt;/h2&gt;
-    &lt;a class="nm-sv-nav-home" href="/sveden"&gt;← К оглавлению раздела&lt;/a&gt;
-  &lt;/div&gt;
-  &lt;ul class="nm-sv-nav-list"&gt;
-    &lt;li&gt;&lt;a href="/sveden/common" class=""&gt;01. Основные сведения&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/struct" class=""&gt;02. Структура и органы управления образовательной организацией&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/document" class=""&gt;03. Документы&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/education" class=""&gt;04. Образование&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/edustandarts" class=""&gt;05. Образовательные стандарты и требования&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/managers" class=""&gt;06. Руководство&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/employees" class=""&gt;07. Педагогический состав&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/objects" class=""&gt;08. Материально-техническое обеспечение и оснащенность образовательного процесса. Доступная среда&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/grants" class=""&gt;09. Стипендии и меры поддержки обучающихся&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/paid_edu" class=""&gt;10. Платные образовательные услуги&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/budget" class=""&gt;11. Финансово-хозяйственная деятельность&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/vacant" class=""&gt;12. Вакантные места для приема (перевода) обучающихся&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/inter" class=""&gt;13. Международное сотрудничество&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="/sveden/catering" class=""&gt;14. Организация питания в образовательной организации&lt;/a&gt;&lt;/li&gt;
-  &lt;/ul&gt;
-&lt;/nav&gt;
 &lt;/div&gt;<!-- nominify end --></code></pre>
       </div>
      </div>
