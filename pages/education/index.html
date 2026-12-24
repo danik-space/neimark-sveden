@@ -178,6 +178,15 @@ body:has(.nm-sv-wrap),
   background: transparent !important;
 }
 .nm-sv-table tr:last-child td { border-bottom: none; }
+.nm-sv-kv &gt; .nm-sv-table-wrap {
+  grid-column: 1 / -1;
+  margin: 6px 0 16px;
+}
+.nm-sv-table thead tr:first-child th[colspan] {
+  border-bottom: 1px solid rgba(185, 203, 223, 0.22);
+  text-align: center;
+}
+.nm-sv-table th[rowspan] { vertical-align: middle; }
 .nm-sv-doc-list {
   list-style: none;
   padding: 0;
@@ -412,6 +421,7 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
   .nm-sv-kv { grid-template-columns: 1fr; gap: 0; }
   .nm-sv-k { font-size: 15px; line-height: 1.4; padding: 12px 0 4px; border-bottom: none; color: #b9cbdf; }
   .nm-sv-v { font-size: 15px; line-height: 1.4; padding: 0 0 12px; border-bottom: 1px solid rgba(185, 203, 223, 0.16); }
+  .nm-sv-kv &gt; .nm-sv-table-wrap { margin: 2px 0 14px; }
   .nm-sv-grid { grid-template-columns: 1fr; gap: 10px; }
   .nm-sv-card { padding: 14px 16px; min-height: 52px; }
   .nm-sv-card-title { font-size: 14.5px; }
@@ -528,6 +538,16 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
             &lt;td itemprop="eduPred"&gt;УП 2024:&lt;br&gt;Языки программирования&lt;br&gt;Технологии и методы программирования&lt;br&gt;Проектирование системного программного обеспечения&lt;br&gt;Скриптовые языки программирования&lt;br&gt;Сети и системы передачи информации&lt;br&gt;Защита информации от утечек по техническим каналам&lt;br&gt;Методы и средства криптографической защиты информации&lt;br&gt;Безопасность операционных систем&lt;br&gt;Безопасность систем баз данных&lt;br&gt;Программно – аппаратные средства защиты информации&lt;br&gt;Управление информационной безопасностью&lt;br&gt;Поиск уязвимостей в автоматизированных системах&lt;br&gt;Интеллектуальные методы информационной безопасности открытых информационных систем&lt;br&gt;Разработка и эксплуатация автоматизированных систем в защищенном исполнении&lt;br&gt;Защищенное администрирование информационных систем&lt;br&gt;Программирование на языках низкого уровня в задачах защиты информации&lt;br&gt;Основы построения защищенных компьютерных сетей&lt;/td&gt;
             &lt;td itemprop="eduPrac"&gt;На стороне базовой организации&lt;/td&gt;
           &lt;/tr&gt;
+          &lt;tr itemprop="eduAccred"&gt;
+            &lt;td itemprop="eduCode"&gt;—&lt;/td&gt;
+            &lt;td itemprop="eduName"&gt;Дополнительная профессиональная программа повышения квалификации «Цифровое строительство: от ТИМ (BIM) до искусственного интеллекта»&lt;/td&gt;
+            &lt;td itemprop="eduProf"&gt;Дополнительная профессиональная программа повышения квалификации «Цифровое строительство: от ТИМ (BIM) до искусственного интеллекта»&lt;/td&gt;
+            &lt;td itemprop="eduLevel"&gt;Дополнительное профессиональное образование (повышение квалификации)&lt;/td&gt;
+            &lt;td itemprop="eduForm"&gt;Очная (с применением электронного обучения и дистанционных образовательных технологий)&lt;/td&gt;
+            &lt;td itemprop="learningTerm"&gt;720 часов (с 01.09.2025 по 31.01.2027)&lt;/td&gt;
+            &lt;td itemprop="eduPred"&gt;УП:&lt;br&gt;Нормативно-правовые аспекты BIM&lt;br&gt;Управление жизненным циклом объекта ОКС на основе BIM&lt;br&gt;Организация и управление BIM-процессами&lt;br&gt;Искусственный интеллект в строительстве&lt;br&gt;Итоговая аттестация&lt;/td&gt;
+            &lt;td itemprop="eduPrac"&gt;—&lt;/td&gt;
+          &lt;/tr&gt;
         &lt;/tbody&gt;
       &lt;/table&gt;
     &lt;/div&gt;
@@ -538,11 +558,106 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
       &lt;div class="nm-sv-k"&gt;Языки, на которых осуществляется образование (обучение)&lt;/div&gt;
       &lt;div class="nm-sv-v" itemprop="languageEl"&gt;&lt;a href="https://file.neimark-it.ru/%D0%A1%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BE%D0%B1%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B8%CC%86%20%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/32.%20%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0%D1%85%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%B8%20%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D0%B5%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%B8%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%BC%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5.pdf" target="_blank" rel="noopener"&gt;Положение о языках образования и порядке получения образования на иностранном языке в автономной некоммерческой организаций высшего образования «Университет НЕЙМАРК»&lt;/a&gt;&lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Информация о численности обучающихся&lt;/div&gt;
-      &lt;div class="nm-sv-v" itemprop="eduChislenEl"&gt;По состоянию на текущую дату обучающиеся (в том числе иностранные граждане) отсутствуют. &lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ ДОКУМЕНТ С ЭП: справка о численности обучающихся по формам и источникам финансирования]&lt;/span&gt;&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="eduChislenEl"&gt;По состоянию на текущую дату обучающиеся (в том числе иностранные граждане) отсутствуют.&lt;/div&gt;
+      &lt;div class="nm-sv-table-wrap"&gt;
+        &lt;table class="nm-sv-table"&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;Код, наименование специальности, направления подготовки&lt;/th&gt;
+              &lt;th&gt;Уровень образования&lt;/th&gt;
+              &lt;th&gt;Форма обучения&lt;/th&gt;
+              &lt;th&gt;Численность обучающихся за счёт бюджетных ассигнований федерального бюджета&lt;/th&gt;
+              &lt;th&gt;Из них численность обучающихся, являющихся иностранными гражданами, за счёт бюджетных ассигнований федерального бюджета&lt;/th&gt;
+              &lt;th&gt;Численность обучающихся за счёт бюджетов субъектов Российской Федерации&lt;/th&gt;
+              &lt;th&gt;Из них численность обучающихся, являющихся иностранными гражданами, за счёт бюджетов субъектов Российской Федерации&lt;/th&gt;
+              &lt;th&gt;Численность обучающихся за счёт местных бюджетов&lt;/th&gt;
+              &lt;th&gt;Из них численность обучающихся, являющихся иностранными гражданами, за счёт местных бюджетов&lt;/th&gt;
+              &lt;th&gt;Численность обучающихся по договорам об оказании платных образовательных услуг&lt;/th&gt;
+              &lt;th&gt;Из них численность обучающихся, являющихся иностранными гражданами, по договорам об оказании платных образовательных услуг&lt;/th&gt;
+              &lt;th&gt;Общая численность обучающихся&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr itemprop="eduChislen"&gt;
+              &lt;td itemprop="eduCode eduName"&gt;отсутствуют&lt;/td&gt;
+              &lt;td itemprop="eduLevel"&gt;—&lt;/td&gt;
+              &lt;td itemprop="eduForm"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberBF"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberBFF"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberBR"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberBRF"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberBM"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberBMF"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberP"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberPF"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberAll"&gt;—&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+      &lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Информация о результатах приёма&lt;/div&gt;
-      &lt;div class="nm-sv-v" itemprop="eduPriemEl"&gt;Приём на программы высшего образования в текущем периоде не осуществлялся (для ДПО квоты не установлены). &lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ ДОКУМЕНТ С ЭП при наличии приёма]&lt;/span&gt;&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="eduPriemEl"&gt;Приём на программы высшего образования в текущем периоде не осуществлялся (для ДПО квоты не установлены).&lt;/div&gt;
+      &lt;div class="nm-sv-table-wrap"&gt;
+        &lt;table class="nm-sv-table"&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th rowspan="2"&gt;Код, наименование специальности, направления подготовки&lt;/th&gt;
+              &lt;th rowspan="2"&gt;Форма обучения&lt;/th&gt;
+              &lt;th rowspan="2"&gt;Уровень образования&lt;/th&gt;
+              &lt;th rowspan="2"&gt;Зачислены — всего&lt;/th&gt;
+              &lt;th colspan="4"&gt;Результаты приёма обучающихся за счёт (количество человек)&lt;/th&gt;
+              &lt;th rowspan="2"&gt;Средняя сумма набранных баллов по всем вступительным испытаниям&lt;/th&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;th&gt;бюджетных ассигнований федерального бюджета&lt;/th&gt;
+              &lt;th&gt;бюджетов субъектов Российской Федерации&lt;/th&gt;
+              &lt;th&gt;местных бюджетов&lt;/th&gt;
+              &lt;th&gt;средств физических и (или) юридических лиц&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr itemprop="eduPriem"&gt;
+              &lt;td itemprop="eduCode eduName"&gt;отсутствуют&lt;/td&gt;
+              &lt;td itemprop="eduForm"&gt;—&lt;/td&gt;
+              &lt;td itemprop="eduLevel"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberAll"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberBF"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberBR"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberBM"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberP"&gt;—&lt;/td&gt;
+              &lt;td itemprop="score"&gt;—&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+      &lt;/div&gt;
       &lt;div class="nm-sv-k"&gt;Информация о результатах перевода, восстановления и отчисления&lt;/div&gt;
-      &lt;div class="nm-sv-v" itemprop="eduPerevodEl"&gt;Перевод, восстановление и отчисление обучающихся в отчётном периоде не производились. &lt;span class="nm-sv-stub"&gt;[ТРЕБУЕТСЯ ДОКУМЕНТ С ЭП при наличии движения контингента]&lt;/span&gt;&lt;/div&gt;
+      &lt;div class="nm-sv-v" itemprop="eduPerevodEl"&gt;Перевод, восстановление и отчисление обучающихся в отчётном периоде не производились.&lt;/div&gt;
+      &lt;div class="nm-sv-table-wrap"&gt;
+        &lt;table class="nm-sv-table"&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;Код, наименование специальности, направления подготовки&lt;/th&gt;
+              &lt;th&gt;Уровень образования&lt;/th&gt;
+              &lt;th&gt;Форма обучения&lt;/th&gt;
+              &lt;th&gt;Численность обучающихся, переведённых в другие образовательные организации&lt;/th&gt;
+              &lt;th&gt;Численность обучающихся, переведённых из других образовательных организаций&lt;/th&gt;
+              &lt;th&gt;Численность восстановленных обучающихся&lt;/th&gt;
+              &lt;th&gt;Численность отчисленных обучающихся&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr itemprop="eduPerevod"&gt;
+              &lt;td itemprop="eduCode eduName"&gt;отсутствуют&lt;/td&gt;
+              &lt;td itemprop="eduLevel"&gt;—&lt;/td&gt;
+              &lt;td itemprop="eduForm"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberOut"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberTo"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberRes"&gt;—&lt;/td&gt;
+              &lt;td itemprop="numberExp"&gt;—&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+      &lt;/div&gt;
     &lt;/div&gt;
   &lt;/section&gt;
   &lt;section class="nm-sv-sec"&gt;
@@ -655,6 +770,19 @@ body.blind-mode .nm-sv-wrap a { color: #00ffff !important; }
             &lt;td itemprop="educationShedule"&gt;—&lt;/td&gt;
             &lt;td itemprop="eduPr"&gt;—&lt;/td&gt;
             &lt;td itemprop="methodology"&gt;—&lt;/td&gt;
+          &lt;/tr&gt;
+          &lt;tr itemprop="eduOp"&gt;
+            &lt;td itemprop="eduCode"&gt;—&lt;/td&gt;
+            &lt;td itemprop="eduName"&gt;Дополнительная профессиональная программа повышения квалификации «Цифровое строительство: от ТИМ (BIM) до искусственного интеллекта»&lt;/td&gt;
+            &lt;td itemprop="eduLevel"&gt;Дополнительное профессиональное образование (повышение квалификации)&lt;/td&gt;
+            &lt;td itemprop="eduProf"&gt;Дополнительная профессиональная программа повышения квалификации «Цифровое строительство: от ТИМ (BIM) до искусственного интеллекта»&lt;/td&gt;
+            &lt;td itemprop="eduForm"&gt;Очная (с применением электронного обучения и дистанционных образовательных технологий)&lt;/td&gt;
+            &lt;td itemprop="opMain"&gt;&lt;a href="https://file.neimark-it.ru/Сведения%20об%20образовательной%20организации/Образование/ДПО/ДПО_ННГАСУ.pdf" target="_blank" rel="noopener"&gt;ДПО_ННГАСУ.pdf&lt;/a&gt;&lt;/td&gt;
+            &lt;td itemprop="educationPlan"&gt;&lt;a href="https://file.neimark-it.ru/Сведения%20об%20образовательной%20организации/Образование/ДПО/ДПО_ННГАСУ.pdf" target="_blank" rel="noopener"&gt;ДПО_ННГАСУ.pdf&lt;/a&gt;&lt;/td&gt;
+            &lt;td itemprop="educationRpd"&gt;&lt;a href="https://file.neimark-it.ru/Сведения%20об%20образовательной%20организации/Образование/ДПО/ДПО_ННГАСУ.pdf" target="_blank" rel="noopener"&gt;ДПО_ННГАСУ.pdf&lt;/a&gt;&lt;/td&gt;
+            &lt;td itemprop="educationShedule"&gt;&lt;a href="https://file.neimark-it.ru/Сведения%20об%20образовательной%20организации/Образование/ДПО/ДПО_ННГАСУ.pdf" target="_blank" rel="noopener"&gt;ДПО_ННГАСУ.pdf&lt;/a&gt;&lt;/td&gt;
+            &lt;td itemprop="eduPr"&gt;&lt;a href="https://file.neimark-it.ru/Сведения%20об%20образовательной%20организации/Образование/ДПО/ДПО_ННГАСУ.pdf" target="_blank" rel="noopener"&gt;ДПО_ННГАСУ.pdf&lt;/a&gt;&lt;/td&gt;
+            &lt;td itemprop="methodology"&gt;&lt;a href="https://file.neimark-it.ru/Сведения%20об%20образовательной%20организации/Образование/ДПО/ДПО_ННГАСУ.pdf" target="_blank" rel="noopener"&gt;ДПО_ННГАСУ.pdf&lt;/a&gt;&lt;/td&gt;
           &lt;/tr&gt;
         &lt;/tbody&gt;
       &lt;/table&gt;
