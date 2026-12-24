@@ -114,6 +114,12 @@ body:has(.nm-sv-wrap),
 .nm-sv-wrap .nm-sv-acc .nm-sv-doc-list {
   padding: 14px 14px 16px;
 }
+.nm-sv-wrap .nm-sv-doc-list + .nm-sv-acc {
+  margin-top: 12px;
+}
+.nm-sv-wrap .nm-sv-acc + .nm-sv-doc-list {
+  margin-top: 12px;
+}
 body.blind-mode .nm-sv-wrap .nm-sv-acc,
 body.blind-mode .nm-sv-wrap .nm-sv-acc > summary {
   background: #000000 !important;
