@@ -152,3 +152,82 @@ body.blind-mode .nm-sv-wrap .nm-sv-doc-item:hover .nm-sv-badge-pdf {
     padding: 12px 10px 14px;
   }
 }
+/* Compact document lists and accordions inside eduOp table cells */
+.nm-sv-wrap .nm-sv-table .nm-sv-cell-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.nm-sv-wrap .nm-sv-table .nm-sv-cell-list a {
+  display: inline;
+  line-height: 1.35;
+}
+.nm-sv-wrap .nm-sv-table .nm-sv-cell-acc {
+  background: #1a242c;
+  border: 1px solid rgba(185, 203, 223, 0.24);
+  border-radius: 6px;
+  overflow: hidden;
+  max-width: 100%;
+}
+.nm-sv-wrap .nm-sv-table .nm-sv-cell-acc > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 8px 10px;
+  color: #fd9968;
+  font-size: 13.5px;
+  line-height: 1.35;
+  background: #1a242c;
+}
+.nm-sv-wrap .nm-sv-table .nm-sv-cell-acc > summary::-webkit-details-marker {
+  display: none;
+}
+.nm-sv-wrap .nm-sv-table .nm-sv-cell-acc > summary::after {
+  content: ' +';
+  color: #fd9968;
+}
+.nm-sv-wrap .nm-sv-table .nm-sv-cell-acc[open] > summary {
+  border-bottom: 1px solid rgba(253, 153, 104, 0.35);
+}
+.nm-sv-wrap .nm-sv-table .nm-sv-cell-acc[open] > summary::after {
+  content: ' –';
+}
+.nm-sv-wrap .nm-sv-table .nm-sv-cell-acc > summary:hover,
+.nm-sv-wrap .nm-sv-table .nm-sv-cell-acc > summary:focus-visible {
+  background: #232f3a;
+  outline: none;
+}
+.nm-sv-wrap .nm-sv-table .nm-sv-cell-acc .nm-sv-cell-list {
+  max-height: 280px;
+  overflow: auto;
+  padding: 8px 10px 10px;
+  scrollbar-color: #fd9968 #172028;
+  scrollbar-width: thin;
+}
+.nm-sv-wrap .nm-sv-table td .nm-sv-cell-list + .nm-sv-cell-list,
+.nm-sv-wrap .nm-sv-table td a + .nm-sv-cell-list,
+.nm-sv-wrap .nm-sv-table td .nm-sv-cell-list + a,
+.nm-sv-wrap .nm-sv-table td a + a {
+  margin-top: 6px;
+}
+body.blind-mode .nm-sv-wrap .nm-sv-table .nm-sv-cell-acc,
+body.blind-mode .nm-sv-wrap .nm-sv-table .nm-sv-cell-acc > summary {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+body.blind-mode .nm-sv-wrap .nm-sv-table .nm-sv-cell-acc > summary::after {
+  color: #ffffff !important;
+}
+@media (max-width: 768px) {
+  .nm-sv-wrap .nm-sv-table .nm-sv-cell-acc > summary {
+    font-size: 13px;
+    padding: 7px 8px;
+  }
+  .nm-sv-wrap .nm-sv-table .nm-sv-cell-acc .nm-sv-cell-list {
+    max-height: 220px;
+    padding: 7px 8px 8px;
+  }
+}
